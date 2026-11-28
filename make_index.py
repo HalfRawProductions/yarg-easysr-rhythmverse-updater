@@ -140,10 +140,10 @@ window.AMBIENT = {
   <span>❄🍂 Snow &amp; leaves</span><span class="state">ON</span>
 </button>
 <div class="wrap">
-  <h1>YARG EasySR</h1>
-  <a>Created by HalfRawProductions</a>
+  <img src="yarg_easysr.png" alt="YARG EasySR Logo" width="120">
+  <br>
+  <a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Created by HalfRawProductions</a>
   <br><br>
-
   <style>
   .steps-list {
     padding-left: 20px;
